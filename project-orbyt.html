@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Project Orbyt: Building a GRC Programme from Scratch | Reward Oladejo-Olagboye</title>
-<meta name="description" content="Project Orbyt: thirty GRC deliverables for a fictional UK payments fintech, from governance and risk to ISO 27001, NIST CSF and board reporting. By Reward Oladejo-Olagboye.">
+<meta name="description" content="Project Orbyt: a GRC programme built from scratch for a fictional UK payments fintech, from governance and risk to ISO 27001, NIST CSF and board reporting. By Reward Oladejo-Olagboye.">
 <meta name="author" content="Reward Oladejo-Olagboye">
 <link rel="canonical" href="https://rewardolagboye.github.io/project-orbyt.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Reward Oladejo-Olagboye">
 <meta property="og:title" content="Project Orbyt: Building a GRC Programme from Scratch | Reward Oladejo-Olagboye">
-<meta property="og:description" content="Project Orbyt: thirty GRC deliverables for a fictional UK payments fintech, from governance and risk to ISO 27001, NIST CSF and board reporting. By Reward Oladejo-Olagboye.">
+<meta property="og:description" content="Project Orbyt: a GRC programme built from scratch for a fictional UK payments fintech, from governance and risk to ISO 27001, NIST CSF and board reporting. By Reward Oladejo-Olagboye.">
 <meta property="og:url" content="https://rewardolagboye.github.io/project-orbyt.html">
 <meta property="og:image" content="https://rewardolagboye.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -40,7 +40,7 @@
     <div class="head">
       <div class="eyebrow">Featured project</div>
       <h1 style="font-size:clamp(34px,5vw,52px);color:#fff;margin:10px 0 14px">Project Orbyt: Building a GRC Programme from Scratch</h1>
-      <p class="lead">Thirty deliverables as the GRC Analyst at Orbyt, a fictional UK payments fintech that needs ISO 27001 to win three enterprise clients. Each brief comes from a role in the business, each deliverable is reviewed against defined acceptance criteria, and each one builds on the last, from governance and risk to a Statement of Applicability and a board report.</p>
+      <p class="lead">As the GRC Analyst at Orbyt, a fictional UK payments fintech that needs ISO 27001 to win three enterprise clients, I am building its governance, risk and compliance programme from the ground up. Each brief comes from a role in the business, each deliverable is reviewed against defined acceptance criteria, and each one builds on the last. Three phases are delivered below, with a roadmap for the audit, assurance and certification work that follows.</p>
     </div>
 
     <div class="orbyt">
@@ -53,8 +53,7 @@
       </div>
     </div>
 
-    <div class="progress" id="progress"></div>
-    <div class="progress-label"><span>Started 20 Oct 2026</span><span id="progress-text"></span><span>Deliverable 30</span></div>
+    <div class="stats" style="margin:0 0 40px"><div class="stat"><b id="st-del"></b><span>Deliverables delivered</span></div><div class="stat"><b id="st-ph"></b><span>Programme phases delivered</span></div><div class="stat"><b id="st-doc"></b><span>Documents to read</span></div><div class="stat"><b>16</b><span>Risks on the live register</span></div></div>
 
     <div class="live" id="live">
       <div>
@@ -149,18 +148,18 @@ const TERMS=[
   {n:11,t:"Vulnerability management lab",from:"CISO",brief:"Write our vulnerability management standard, then test it on a real scan and tell the Security Committee what it found.",built:["A Vulnerability Management Standard: authenticated scanning by default, CVSS, EPSS and CISA KEV for priority, and fix deadlines set from the release date","Tested it with a real Nessus Essentials scan of my own Mac, standing in for an engineer laptop with AWS admin access","The outside scan showed nothing; the authenticated scan found 20 macOS findings, at least 4 critical and 8 high","One known exploited critical (CVE-2026-65400, on the CISA KEV list) turned KRI 3 red; a triage memo set one fix and a 7 day deadline"],tags:["Nessus Essentials","CVSS","EPSS","CISA KEV","PCI DSS 6.3 and 11.3"],lab:true},
   {n:12,t:"Register update and committee decisions",from:"CISO",brief:"Bring the register up to date with everything we learned this phase and tell the committee what it must decide.",built:["Register grown to 16 risks, with a duplicate check method for new entries","R02 (AWS takeover) held at Critical 20 and escalated to the board with a dated treatment plan","New R15 for the KYC transfer to India and R16 for data theft from staff laptops","KRIs linked to every risk, a change log and a one page note with two clear decisions"],tags:["Risk register","Board escalation","KRIs","Change log"],test:true}
  ]},
- {name:"Phase 3",title:"Frameworks and Controls",state:"In progress",intro:"From risk to a certifiable management system. Phase 3 maps Orbyt's work onto ISO 27001, NIST, PCI DSS and UK GDPR, with hands on identity and cloud labs.",days:[
+ {name:"Phase 3",title:"Frameworks and Controls",state:"Delivered",intro:"From risk to a certifiable management system: the ISMS context and scope, a Statement of Applicability across all 93 Annex A controls, and a NIST CSF 2.0 profile the board can read at a glance.",days:[
   {n:13,t:"ISMS context, scope and readiness assessment",from:"CEO",brief:"The enterprise prospects want a date. Tell me what our ISMS covers, who it serves and how ready we really are for the ISO 27001 audit.",built:["Context of the organisation: internal and external issues, including a reasoned decision that climate change is relevant","14 interested parties with their requirements, and which ones the ISMS addresses","Whole company scope statement for the certificate, with the reasons a narrow scope would fail","Readiness assessment of all 25 requirements in clauses 4 to 10: 2 met, 11 partly met, 12 not met","Five decisions for the CEO and a realistic path to certification in the third quarter of 2027"],tags:["ISO 27001:2022 clauses 4 to 10","ISMS scope","Interested parties","Readiness assessment"]},
   {n:14,t:"Statement of Applicability",from:"CISO",brief:"The auditor will start with our Statement of Applicability. Go through all 93 Annex A controls, tell us which apply, where we really stand and what matters most to fix.",built:["Statement of Applicability covering all 93 Annex A controls, each with justification, linked risks, status, evidence, owner and target date","91 controls applicable and 2 justified exclusions; a control marked Implemented only where records prove it operates","Honest baseline: 2 implemented, 34 partly implemented, 34 planned and 21 not started","AWS data centre controls kept as Partly implemented until AWS assurance reports are reviewed","Top 10 controls to close, ranked by the risks they treat, led by privileged access for the Critical R02"],tags:["ISO 27001:2022 Annex A","Clause 6.1.3 d","Statement of Applicability","Shared responsibility"]},
   {n:15,t:"NIST CSF 2.0 profile and board note",from:"Chief Risk Officer",brief:"The board does not read control lists. Give them one picture of where Orbyt stands on cyber, where it should be, and what to fix first.",built:["NIST CSF 2.0 Organizational Profile: all 22 categories scored 0 to 4 against evidence, with current and target levels","Govern strongest at 2.0; Detect (0.5) and Respond (0.75) weakest","Targets of 3 in every Function and 4 only for access control and data security, in line with the board's averse appetite for cardholder data risk","One page board note with a current against target chart, the three biggest gaps and one decision for the board"],tags:["NIST CSF 2.0","Organizational Profile","Board reporting","Gap analysis"]}
- ],upcoming:["PCI DSS v4.0.1, CIS Controls and Cyber Essentials","Identity and access management (lab)","Cloud security and a CIS benchmark scan on AWS (lab)","UK GDPR, the Data Protection Act 2018 and DPIAs","Control mapping across frameworks"]},
- {name:"Phase 4",title:"Audit, Assurance and Operations",state:"Upcoming",upcoming:["The audit lifecycle","Evidence and control testing (lab)","Gap analysis, remediation tracking and GRC tools","SOC 2 and PCI DSS assessments in practice","Operational resilience and incident response governance","Security awareness, metrics and board reporting","AI governance: ISO 42001, the EU AI Act and fraud model risk"]},
- {name:"Phase 5",title:"Certification Readiness",state:"Upcoming",upcoming:["Orbyt risk assessment and Statement of Applicability","Board report and presentation","Final assessment and mock interview"]}
+ ]},
+ {name:"Roadmap",title:"Next stage of the programme",intro:"Every GRC programme has a next stage. This is Orbyt's: the remaining framework work, then audit and assurance, then readiness for the ISO 27001 certification audit. Each item moves into a delivered phase when it is complete.",roadmap:[
+  {h:"Frameworks and controls",items:["PCI DSS v4.0.1, CIS Controls and Cyber Essentials","Identity and access management, with a hands on access review","Cloud security and a CIS benchmark scan on AWS","UK GDPR, the Data Protection Act 2018 and DPIAs","Control mapping across frameworks"]},
+  {h:"Audit, assurance and operations",items:["The internal audit lifecycle","Evidence collection and control testing","Gap analysis, remediation tracking and GRC tooling","SOC 2 and PCI DSS assessments in practice","Operational resilience and incident response governance","Security awareness, metrics and board reporting","AI governance: ISO 42001, the EU AI Act and fraud model risk"]},
+  {h:"Certification readiness",items:["Final risk assessment and Statement of Applicability","Board report and presentation ahead of the certification audit"]}
+ ]}
 ];
-const DONE=15;
-const pr=document.getElementById('progress');
-for(let i=1;i<=30;i++){const e=document.createElement('i');if(i<=DONE)e.className='done';pr.appendChild(e)}
-document.getElementById('progress-text').textContent=DONE+' of 30 deliverables complete';
+setTimeout(()=>{const ds=TERMS.flatMap(t=>t.days||[]);document.getElementById('st-del').textContent=ds.length;document.getElementById('st-ph').textContent=TERMS.filter(t=>t.days&&t.days.length).length;document.getElementById('st-doc').textContent=ds.reduce((a,d)=>a+(DOCS[d.n]||[]).length,0);},0);
 
 const AV={"CEO":"CE","CISO":"CI","Chief Risk Officer":"CR","CFO":"CF","Head of Operations":"HO"};
 /* Day documents: add an entry per day once the file is in the repository, e.g. 2:{href:"docs/Day 02 Asset Register.pdf",label:"Day 02 Asset Register.pdf"} */
@@ -183,9 +182,8 @@ function render(i){
         </div></div>
       <div class="full"><h4>Frameworks and tools</h4><div class="tags">${d.tags.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div></div></details>`).join('')+'</div>';
   }
-  if(t.upcoming){
-    if(t.days)h+='<p class="term-intro" style="margin-top:26px"><strong style="color:#fff">Still to come in this phase</strong></p>';
-    h+='<div class="upcoming">'+t.upcoming.map((u,k)=>`<div class="up"><b>COMING UP</b>${esc(u)}</div>`).join('')+'</div>';
+  if(t.roadmap){
+    h+=t.roadmap.map(g=>`<p class="term-intro" style="margin:22px 0 12px"><strong style="color:#fff">${esc(g.h)}</strong></p><div class="upcoming">${g.items.map(u=>`<div class="up"><b>PLANNED</b>${esc(u)}</div>`).join('')}</div>`).join('');
   }
   term.innerHTML=h;
   term.querySelectorAll('details.day').forEach(dt=>{
@@ -206,7 +204,7 @@ function play(dt){
     setTimeout(()=>{ty.className='typing on out';
       setTimeout(()=>{ty.className='typing';b.classList.add('show')},1100)},900)},1100);
 }
-TERMS.forEach((t,i)=>{const b=document.createElement('button');b.className='tab';b.setAttribute('role','tab');b.innerHTML=`${t.name} · ${t.title}<span class="state">${t.state}</span>`;b.onclick=()=>render(i);tabs.appendChild(b)});
+TERMS.forEach((t,i)=>{const b=document.createElement('button');b.className='tab';b.setAttribute('role','tab');b.innerHTML=t.roadmap?`${t.name}`:`${t.name} · ${t.title}`;b.onclick=()=>render(i);tabs.appendChild(b)});
 render(0);
 
 
